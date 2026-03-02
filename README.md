@@ -1,4 +1,3 @@
-```md
 # 🛡️ Project INFINIGUARD 27002  
 **Implementing** an ISO/IEC 27002:2022-aligned enterprise information security governance and compliance framework for **Cyberinfiniti Ltd** through structured policy development and measurable compliance monitoring.
 
@@ -352,4 +351,3 @@ Project Lead – INFINIGUARD 27002
 Project INFINIGUARD 27002 establishes a scalable, resilient, ISO-aligned governance and compliance framework that strengthens Cyberinfiniti Ltd’s enterprise security posture, enhances regulatory readiness, and positions the organization for sustainable cybersecurity excellence.
 
 ---
-```
